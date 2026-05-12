@@ -1,0 +1,14 @@
+streamlit>=1.30
+torch>=2.0
+torchvision>=0.15
+numpy
+pandas
+matplotlib
+pillow
+opencv-python-headless
+scipy
+scikit-learn
+captum
+zennit
+grad-cam
+huggingface_hub
