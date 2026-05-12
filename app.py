@@ -444,12 +444,9 @@ if uploaded is None:
     st.info("⬅️ Upload an image from the sidebar to begin.")
     st.stop()
 
-if not os.path.exists(weights_path):
-    st.error(
-        f"Weights file not found: `{weights_path}`. "
-        "Update the path in the sidebar."
-    )
-    st.stop()
+# Note: we don't check os.path.exists(weights_path) here, because load_model
+# will fall back to downloading from Hugging Face Hub if the local file is
+# missing. Its own validation produces a clear error if HF isn't configured.
 
 # ────────────  LOAD MODEL  ────────────
 try:
